@@ -132,3 +132,15 @@ under `Docs/`. `FOUNDATIONS.md` records milestone acceptance and local commits.
 - Risk rules use fixed demonstration limits rather than portfolio state.
 - Fixture and replay market data are supported; no default internet provider is configured.
 - SQLite persistence is local and synchronous.
+
+## Contributing
+
+Bug reports, reproducible test cases, documentation improvements, and focused
+pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before
+opening a pull request. The guide documents local validation commands, review
+expectations, and the project's PAPER-only safety requirements.
+
+## License
+
+HERMES-OS is made available under the Apache License 2.0. See [LICENSE](LICENSE)
+for the complete license text.
